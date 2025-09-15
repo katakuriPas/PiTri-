@@ -24,6 +24,7 @@ public class PiTri {
                 }
                 a++;
             }
+            //koko
         } else if (args.length == 3) { //проверить три числа
             int a = Integer.parseInt(args[0]);
             int b = Integer.parseInt(args[1]);
@@ -33,7 +34,6 @@ public class PiTri {
             } else {
                 System.out.println("Эти числа не являются пифагоровой тройкой");
             }
-
         }
     }
 
