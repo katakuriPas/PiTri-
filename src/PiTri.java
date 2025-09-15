@@ -18,7 +18,7 @@ public class PiTri {
                             System.out.println("Числа " + a + ", " + b + ", " + c + " являются пифагоровой тройкой");
                             i++;
                         }
-                        c++;
+                        c++; //soso
                     }
                     b++;
                 }
